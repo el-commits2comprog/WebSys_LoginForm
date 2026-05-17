@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.login-box {
+  background: #fff;
+  width: 100%;
+  max-width: 380px;
+  padding: 32px 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 24px;
+  font-size: 22px;
+}
+
+/* Form group */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+/* Inputs */
+.form-group input[type="text"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #4a90e2;
+}
+
+/* Error border */
+.form-group.has-error input {
+  border-color: #e53935;
+  background-color: #fff8f8;
+}
+
+/* Success border */
+.form-group.is-valid input {
+  border-color: #43a047;
+  background-color: #f6fff6;
+}
+
+/*  Password wrapper  */
+.pw-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.pw-wrap input {
+  width: 100%;
+  padding-right: 56px;
+}
+
+.pw-wrap button {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #4a90e2;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+
+.pw-wrap button:hover {
+  text-decoration: underline;
+}
+
+/* Feedback messages */
+.msg {
+  font-size: 12px;
+  margin-top: 5px;
+  display: none;
+}
+
+.msg.error {
+  color: #e53935;
+}
+
+.msg.success {
+  color: #43a047;
+}
+
+/* Only show when .visible is added by JS */
+.msg.visible {
+  display: block;
+}
+
+/* Remember me */
+.remember-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.remember-row label {
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+}
+
+/* Submit */
+#submitBtn {
+  width: 100%;
+  padding: 11px;
+  background-color: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#submitBtn:hover {
+  background-color: #357abd;
+}
+
+/* Banners */
+.banner {
+  margin-top: 16px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  text-align: center;
+  display: none;
+}
+
+.banner.success {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #a5d6a7;
+}
+
+.banner.visible {
+  display: block;
+}
+
+/* Footer */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #eee;
+}
+
+.footer-links a {
+  font-size: 13px;
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
